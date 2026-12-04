@@ -75,6 +75,18 @@ O programa contempla os seguintes conteúdos matemáticos:
 4. Configure as dependências necessárias, caso existam.
 5. Execute o arquivo principal do programa.
 
+## 🎬 APRESENTAÇÃO DO PROJETO
+
+<div align="center">
+
+### 🚀 CONHEÇA O PROJETO EM VÍDEO!
+
+**▶️ [CLIQUE AQUI PARA ASSISTIR À APRESENTAÇÃO NO YOUTUBE](https://youtu.be/R0WVmEN_T8A?si=ItupWVGIa7i55NXZ)**
+
+📺 Confira a demonstração e conheça as funcionalidades do programa!
+
+</div>
+
 ## 👨‍💻 Desenvolvedores
 
 - Arthur Francisco S. Geske
