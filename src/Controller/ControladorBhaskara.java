@@ -28,10 +28,15 @@ public class ControladorBhaskara {
         int b = Integer.parseInt(jtfB.getText());
         int c = Integer.parseInt(jtfC.getText());
         double delta = Math.pow(b, 2) - 4 * a * c;
-        double t1 = (-b + Math.sqrt(delta)) / (2 * a);
-        double t2 = (-b - Math.sqrt(delta)) / (2 * a);
-        jl1.setText(String.format("Xi = %.2f", t1));
-        jl2.setText(String.format("Xii = %.2f", t2));
+        if (delta <= 0){
+            jl1.setText("Valores inválidos");
+            jl2.setText("");
+        } else {
+            double t1 = (-b + Math.sqrt(delta)) / (2 * a);
+            double t2 = (-b - Math.sqrt(delta)) / (2 * a);
+            jl1.setText(String.format("Xi = %.2f", t1));
+            jl2.setText(String.format("Xii = %.2f", t2));
+        }
     }
     
 }
