@@ -22,11 +22,15 @@ public class ControladorJurosSimples {
         this.jLabelTotal = jLabelTotal;
     }
     
-   public void calcular(){
-       int capital = Integer.parseInt(jTextFieldC.getText());
-       float taxaJuros = Float.parseFloat(jTextFieldJ.getText());
-       int tempo = Integer.parseInt(jTextFieldT.getText());
-       float t = (float) capital + (capital * (taxaJuros / 100) * tempo);
-       jLabelTotal.setText(String.format("%.2f", t));
-   } 
+    public void calcular(){
+        int capital = Integer.parseInt(jTextFieldC.getText());
+        float taxaJuros = Float.parseFloat(jTextFieldJ.getText());
+        int tempo = Integer.parseInt(jTextFieldT.getText());
+        if (capital <= 0 || tempo <= 0) {
+            jLabelTotal.setText("Capital ou Tempo inválidos");
+        } else {
+            float t = (float) capital + (capital * (taxaJuros / 100) * tempo);
+            jLabelTotal.setText(String.format("%.2f", t));
+        }
+    } 
 }

@@ -23,8 +23,12 @@ public class ControladorTra {
     }
     
     public void calcular(){
-        float t = ((Integer.parseInt(jtf1.getText()) + Integer.parseInt(jtf2.getText())) * Integer.parseInt(jtf3.getText())) / 2.0f;
-        jl.setText(String.format("%.2f", t));
+        if (Integer.parseInt(jtf1.getText()) <= 0 || Integer.parseInt(jtf2.getText()) <= 0 || Integer.parseInt(jtf3.getText()) <= 0){
+            jl.setText("Valores inválidos");
+        } else {
+            float t = ((Integer.parseInt(jtf1.getText()) + Integer.parseInt(jtf2.getText())) * Integer.parseInt(jtf3.getText())) / 2.0f;
+            jl.setText(String.format("%.2f", t));
+        }
     }
     
 }

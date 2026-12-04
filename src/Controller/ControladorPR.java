@@ -24,8 +24,12 @@ public class ControladorPR {
     public void calcular(){
         int n = Integer.parseInt(jtf1.getText());
         int l = Integer.parseInt(jtf2.getText());
-        double t = (n * Math.pow(l, 2)) / (4 * Math.tan(Math.PI / n));
-        jl.setText(String.format("%.2f", t));
+        if (n <= 0 || l <= 0){
+            jl.setText("Valores inválidos");
+        } else {
+            double t = (n * Math.pow(l, 2)) / (4 * Math.tan(Math.PI / n));
+            jl.setText(String.format("%.2f", t));
+        }
     }
     
 }

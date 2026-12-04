@@ -24,8 +24,12 @@ public class ControladorLogaritmo {
     public void calcular(){
         int v1 = Integer.parseInt(jtf1.getText());
         int v2 = Integer.parseInt(jtf2.getText());
-        double t = Math.log(v1) / Math.log(v2);
-        jl1.setText(String.format("%.2f", t));
+        if (v1 <= 0 || v2 <= 0) {
+            jl1.setText("Valores inválidos");
+        } else {
+            double t = Math.log(v1) / Math.log(v2);
+            jl1.setText(String.format("%.2f", t));
+        }
     }
     
 }

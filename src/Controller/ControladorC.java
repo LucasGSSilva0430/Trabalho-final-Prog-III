@@ -21,8 +21,12 @@ public class ControladorC {
     }
     
     public void calcular(){
-        double t = Math.PI * Math.pow(Float.parseFloat(jtf.getText()), 2);
-        jl.setText(String.format("%.2f", t));
+        if (Float.parseFloat(jtf.getText()) <= 0){
+            jl.setText("Valores inválidos");
+        } else {
+            double t = Math.PI * Math.pow(Float.parseFloat(jtf.getText()), 2);
+            jl.setText(String.format("%.2f", t));
+        }
     }
     
 }

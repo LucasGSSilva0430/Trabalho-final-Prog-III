@@ -26,8 +26,12 @@ public class ControladorJurosCompostos {
         int v1 = Integer.parseInt(jtf1.getText());
         float v2 = Float.parseFloat(jtf2.getText());
         int v3 = Integer.parseInt(jtf3.getText());
-        double t = v1 * Math.pow(1 + (v2 / 100), v3);
-        jLabel1.setText(String.format("%.2f", t));
+        if (v1 <= 0 || v2 <= 0) {
+            jLabel1.setText("Capital ou Tempo inválidos");
+        } else {
+            double t = v1 * Math.pow(1 + (v2 / 100), v3);
+            jLabel1.setText(String.format("%.2f", t));
+        }
     }
     
 }

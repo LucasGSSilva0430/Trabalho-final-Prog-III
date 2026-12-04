@@ -27,8 +27,12 @@ public class ControladorFracao {
     public void calcular(){
         int v1 = Integer.parseInt(jftf1.getText());
         int v2 = Integer.parseInt(jftf2.getText());
-        float t = (float) v1/v2;
-        jLabelTotal.setText(String.format("%.2f", t));
+        if (v2 == 0){
+            jLabelTotal.setText("Denominador inválido");
+        } else {
+            float t = (float) v1/v2;
+            jLabelTotal.setText(String.format("%.2f", t));
+        }
     }
     
 }

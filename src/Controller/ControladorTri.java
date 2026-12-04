@@ -21,8 +21,12 @@ public class ControladorTri {
         this.jtf2 = jtf2;
     }
     public void calcular(){
-        float t = (Integer.parseInt(jtf1.getText()) * Integer.parseInt(jtf2.getText())) / 2.0f;
-        jl.setText(String.format("%.2f", t));
+        if (Integer.parseInt(jtf1.getText()) <= 0 || Integer.parseInt(jtf2.getText()) <= 0){
+            jl.setText("Valores inválidos");
+        } else {
+            float t = (Integer.parseInt(jtf1.getText()) * Integer.parseInt(jtf2.getText())) / 2.0f;
+            jl.setText(String.format("%.2f", t));
+        }
     }
     
 }
